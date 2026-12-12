@@ -40,7 +40,7 @@ class BitcoinRpcClient:
         }).encode("utf-8")
 
         token = base64.b64encode(
-            f"{self.config.username}:{self.config.password}".encode("utf-8")
+            f"{self.config.username}:{self.config.password}".encode()
         ).decode("ascii")
         request = Request(
             self.config.url,
