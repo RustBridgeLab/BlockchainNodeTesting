@@ -1,7 +1,7 @@
 """Environment-based configuration for a Bitcoin Core JSON-RPC endpoint."""
 
-from dataclasses import dataclass
 import os
+from dataclasses import dataclass
 
 
 @dataclass(frozen=True)
